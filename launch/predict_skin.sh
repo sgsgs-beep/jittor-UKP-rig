@@ -1,0 +1,1 @@
+python predict_skin_jittor.py --predict_data_list data/test_list.txt --data_root data --model_name octunet --pretrained_model output_good/skin/best_model.pkl --predict_output_dir predict 

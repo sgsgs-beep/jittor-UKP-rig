@@ -1,0 +1,3 @@
+CUDA_VISIBLE_DEVICES="0, 1, 2, 3" mpirun -np 4 python train_skeleton_jittor.py --train_data_list data/train_list.txt --val_data_list data/val_list.txt --data_root data --model_name octunet --output_dir output/skeleton --pretrained_model ouput_good/skeleton2/skeleton/checkpoint_epoch_40.pkl
+#python train_skeleton_jittor.py --train_data_list data/train_list.txt --val_data_list data/val_list.txt --data_root data --model_name octunet --output_dir output/skeleton  
+#CUDA_VISIBLE_DEVICES="2,3" mpirun -np 2 python train_skeleton_jittor2.py --train_data_list data/train_list.txt --val_data_list data/val_list.txt --data_root data --model_name octunet2 --output_dir output/skeleton  

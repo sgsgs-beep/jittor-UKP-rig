@@ -1,0 +1,4 @@
+#CUDA_VISIBLE_DEVICES="0,1,2,3" mpirun -np 1 python train_skin_jittor.py --train_data_list data/train_list.txt --val_data_list data/val_list.txt --data_root data --model_name octunet --output_dir output/skin
+#python train_skin_jittor.py --train_data_list data/train_list.txt --val_data_list data/val_list.txt --data_root data --model_name octunet --output_dir output/skin
+#CUDA_VISIBLE_DEVICES="3" mpirun -np 1 python train_skin_jittor.py --train_data_list data/train_list.txt --val_data_list data/val_list.txt --data_root data --model_name octunet --output_dir output/skin
+CUDA_VISIBLE_DEVICES="0,1,2,3" mpirun -np 1 python train_skin_jittor_2.py --train_data_list data/train_list.txt --val_data_list data/val_list.txt --data_root data --model_name octunet --output_dir output/skin
